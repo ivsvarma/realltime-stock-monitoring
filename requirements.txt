@@ -1,0 +1,9 @@
+pandas
+numpy
+xgboost
+scikit-learn
+joblib
+streamlit
+requests
+plotly
+matplotlib
